@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>ویدئو دمو</title>
+    <link rel="stylesheet" href="./assets/css/video.css" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+  </head>
+  <body dir="rtl">
+    <!-- اینجا دکمه برگشت هست -->
+    <a class="video--back" href="./index.html#demos" aria-label="برگشت">
+      <i class="fa-solid fa-arrow-right"></i>
+      <span>برگرد</span>
+    </a>
+
+    <!-- اینجا ویدئو هست -->
+    <main class="video--stage">
+      <video
+        id="demoVideo"
+        class="video--player"
+        controls
+        autoplay
+        playsinline
+        preload="metadata"
+      ></video>
+
+      <!-- اینجا پیام نبودن ویدئو هست -->
+      <p class="video--empty" id="videoEmpty" hidden>ویدئو به‌زودی</p>
+    </main>
+
+    <script src="./assets/js/video.js" defer></script>
+  </body>
+</html>
